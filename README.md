@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="banner.png" alt="Full-Stack AI Engineer: AI agents, full-stack web apps, RAG, cloud and CI/CD. Available for freelance and remote contracts." width="100%" />
+</p>
+
 # Hi 👋, I'm Uttam Kumar Mandal
 ### 🔭 Full-Stack AI Engineer | I build & deploy AI agents, RAG & automation systems for businesses | TypeScript, Python, Next.js, NestJS, LangGraph, Docker
 
