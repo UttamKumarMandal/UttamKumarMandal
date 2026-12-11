@@ -15,18 +15,20 @@ Most businesses don't just need another AI prototype. They need reliable, produc
 
 I'm a Full-Stack AI Engineer who builds and deploys AI agents, RAG pipelines, workflow automation, and scalable web applications. I combine a foundation in AI agents and automation with modern full-stack engineering, taking solutions from initial Proof of Concept (POC) to live cloud deployment.
 
-🧩 What I Can Build for Your Team
-🤖 AI Agents & Multi-Agent Workflows: tool calling, memory, human-in-the-loop, and business process automation with LangGraph, LangChain, and Python
-📚 Production RAG & Knowledge Assistants: document ingestion, semantic and hybrid search, vector databases, and context-aware answers with source citations
-🌐 Full-Stack AI Applications: AI-powered web apps and SaaS products with secure APIs, authentication, role-based access control (RBAC), and dashboards, using Python, TypeScript, Next.js, and PostgreSQL
-☁️ Cloud Deployment & Reliability: Dockerized applications, testing, CI/CD pipelines, and deployment to cloud and VPS infrastructure
+## 🧩 What I Can Build for Your Team
 
-🤝 Work With Me
+## 🤖 AI Agents & Multi-Agent Workflows: tool calling, memory, human-in-the-loop, and business process automation with LangGraph, LangChain, and Python
+## 📚 Production RAG & Knowledge Assistants: document ingestion, semantic and hybrid search, vector databases, and context-aware answers with source citations
+## 🌐 Full-Stack AI Applications: AI-powered web apps and SaaS products with secure APIs, authentication, role-based access control (RBAC), and dashboards, using Python, TypeScript, Next.js, and PostgreSQL
+
+## ☁️ Cloud Deployment & Reliability: Dockerized applications, testing, CI/CD pipelines, and deployment to cloud and VPS infrastructure
+
+## 🤝 Work With Me
 
 I'm currently open to freelance client projects, rapid POC builds, and remote contract roles. Whether you want to automate an internal workflow, launch an AI-powered MVP, or integrate intelligent agents into an existing product, let's discuss your goals.
 
-🏗️ Currently building: Multi-tenant SaaS platform with an integrated AI knowledge assistant
-🌱 Currently deepening: LangGraph, multi-agent systems, and AWS cloud deployment
+## 🏗️ Currently building: Multi-tenant SaaS platform with an integrated AI knowledge assistant
+## 🌱 Currently deepening: LangGraph, multi-agent systems, and AWS cloud deployment
 
 ---
 
