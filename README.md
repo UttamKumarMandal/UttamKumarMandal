@@ -5,16 +5,24 @@
 
 ---
 
-## 👨‍💻 About Me
-I am a Full-Stack and AI Engineer focused on designing and delivering scalable, production-ready software with **TypeScript** and **Python**. My work spans the full lifecycle: relational database design, secure REST APIs, modern React/Next.js interfaces, containerized deployment with CI/CD, and AI-driven features built on retrieval-augmented generation (RAG) and agent workflows.
+👨‍💻 About Me
 
-I am currently completing an intensive program in **Software Development with AI Engineering**, where I build multi-tenant SaaS applications with role-based access control, workspace isolation, and intelligent knowledge assistants. I also bring a background in **AI automation**, and I care about clean architecture, maintainability, and measurable business value.
+Most businesses don't just need another AI prototype. They need reliable, production-ready systems that save time, cut manual effort, and integrate cleanly into existing workflows.
 
-- 🏗️ **Currently building:** Multi-tenant SaaS platform with an integrated AI knowledge assistant
-- 🌱 **Currently deepening:** LangGraph, multi-agent systems, and AWS cloud deployment
-- 🧰 **Core strengths:** TypeScript, Python, Node.js/Express, PostgreSQL schema design, Next.js, Docker
-- 🎯 **Open to:** Full-Stack, Backend, and AI Engineer opportunities
-- 📫 **Reach me:** [LinkedIn](https://www.linkedin.com/in/uttamaiautomation) · [datashilpo2@gmail.com](mailto:datashilpo2@gmail.com)
+I'm a Full-Stack AI Engineer who builds and deploys AI agents, RAG pipelines, workflow automation, and scalable web applications. I combine a foundation in AI agents and automation with modern full-stack engineering, taking solutions from initial Proof of Concept (POC) to live cloud deployment.
+
+🧩 What I Can Build for Your Team
+🤖 AI Agents & Multi-Agent Workflows: tool calling, memory, human-in-the-loop, and business process automation with LangGraph, LangChain, and Python
+📚 Production RAG & Knowledge Assistants: document ingestion, semantic and hybrid search, vector databases, and context-aware answers with source citations
+🌐 Full-Stack AI Applications: AI-powered web apps and SaaS products with secure APIs, authentication, role-based access control (RBAC), and dashboards, using Python, TypeScript, Next.js, and PostgreSQL
+☁️ Cloud Deployment & Reliability: Dockerized applications, testing, CI/CD pipelines, and deployment to cloud and VPS infrastructure
+
+🤝 Work With Me
+
+I'm currently open to freelance client projects, rapid POC builds, and remote contract roles. Whether you want to automate an internal workflow, launch an AI-powered MVP, or integrate intelligent agents into an existing product, let's discuss your goals.
+
+🏗️ Currently building: Multi-tenant SaaS platform with an integrated AI knowledge assistant
+🌱 Currently deepening: LangGraph, multi-agent systems, and AWS cloud deployment
 
 ---
 
